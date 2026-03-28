@@ -1,0 +1,13 @@
+num_decks: 6
+reshuffle_penetration: 0.75
+bet_spread: [1, 2, 4, 6]
+ppo:
+  total_timesteps: 5000000
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  gamma: 0.99
+curriculum:
+  phase1_steps: 1000000
+  phase2_steps: 4000000
+checkpoint_every: 500000
