@@ -1,0 +1,1 @@
+"""OpenCV overlay utilities package."""

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Data and model artifacts
+cv_pipeline/data/raw/
+cv_pipeline/data/processed/
+cv_pipeline/data/splits/
+cv_pipeline/detection/weights/
+cv_pipeline/output/
+rl_agent/models/
+!rl_agent/models/best_model.zip
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Misc
+.DS_Store
