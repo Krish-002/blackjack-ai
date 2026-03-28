@@ -1,0 +1,13 @@
+model_path: cv_pipeline/detection/weights/best.pt
+video_source: ""
+zone_split_ratio: 0.4
+tracker:
+  max_missing_frames: 10
+overlay:
+  show_boxes: true
+  show_labels: true
+bet_spread:
+  "<=1": 1
+  "2": 2
+  "3": 4
+  ">=4": 6
